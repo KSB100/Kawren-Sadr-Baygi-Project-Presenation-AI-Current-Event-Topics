@@ -1,0 +1,26 @@
+# Presentation Script
+
+## Script lines
+
+### Introduction
+- Hello everyone, I'm Kawren Sadr-Baygi and welcome to a special presentation in the making. Today, we're going to explore Explainable AI, how it makes decisions, and what it does. What's that, you want to know what Explainable AI is? I'm glad you asked!
+- Explainable AI (XAI) is a set of methods and techniques that help humans understand how artificial intelligence models make decisions or predictions.
+- Instead of treating a model as an opaque "black box," XAI reveals which inputs, patterns, or rules drove an output.
+- It uses simple models like linear regression or decision trees, in which its logic is directly readable by humans.
+
+### Benefits
+- Now, it's time to see what good Explainable AI can do.
+- In healthcare, explainable AI highlights clinical indicators like vital signs or scan regions that contribute to a risk score or diagnosis.
+- In financial services, explainable AI helps identify key factors behind a loan decision, credit risk score, or fraud alert.
+- In auditing and compliance, explainable AI helps teams spot data bias, debug any errors, and ensure that regulatory or governance standards are met.
+
+### Challenges/Concerns
+- Of course, it didn't come without some conflicts.
+- There can be a rough approximation that won't give you the full answer on how a model works.
+- Theft and leaked sensitive training data can occur due to bad actors and also because the information can be a little too detailed.
+- A false sense of trust can occur and lots of complex data may overwhelm decision-makers in fast-paced settings.
+
+### Conclusion
+- There's no denying the fact that Explainable AI is changing how we understand Artificial Intelligence and helps us with key components of our work. The potential benefits outweigh the potential risks.
+- What we must do now is maintain a critical eye on this topic and see how explainable AI assists, and not replace. It's one of the best ways to make it help us out in so many ways, despite its many flaws.
+- Thank you for listening to this special presentation on Explainable AI and I hope you learned something new today, goodbye everyone.
