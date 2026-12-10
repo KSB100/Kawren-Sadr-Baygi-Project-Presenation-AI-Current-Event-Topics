@@ -1,0 +1,15 @@
+# Explainable AI -- understanding how AI makes decisions research
+
+## What is Explainable AI and how does it work?
+
+- Explainable AI (XAI) is a set of methods and techniques that help humans understand how artificial intelligence models make decisions or predictions. 
+- Instead of treating a model as an opaque "black box," XAI reveals which inputs, patterns, or rules drove an output.
+- It uses simple models like linear regression or decision trees, in which its logic is directly readable by humans.
+- There are some post-hoc explanations, where methods applied to complex models (deep neural networks) after training to explain specific outcomes.
+- It includes feature importance rankings, heat maps, counterfactuals, and tools like LIME or SHAP.
+
+## Benefits of Explainable AI
+
+- In healthcare, explainable AI highlights clinical indicators like vital signs or scan regions that contribute to a risk score or diagnosis.
+- In financial services, 
+- In auditing and compliance, 
