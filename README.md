@@ -4,7 +4,7 @@
 - Kawren Sadr-Baygi --> 138951256
 
 # Project Presentation Video
-Video Link: 
+Video Link: [Project AI Presentation Video Link](https://youtu.be/cP1dCmUPZoA)
 
 # Topic Summary
 This topic is about Explainable AI -- understanding how AI makes decisions, applicable to most or all AI tools. As the world keeps changing, it's of great importance to observe and understand how AI is able to make decisions for future reference. 
