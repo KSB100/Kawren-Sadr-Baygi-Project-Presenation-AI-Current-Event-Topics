@@ -1,0 +1,35 @@
+# Explainable AI -- understanding how AI makes decisions research
+
+## What is Explainable AI and how does it work?
+
+- Explainable AI (XAI) is a set of methods and techniques that help humans understand how artificial intelligence models make decisions or predictions. 
+- Instead of treating a model as an opaque "black box," XAI reveals which inputs, patterns, or rules drove an output.
+- It uses simple models like linear regression or decision trees, in which its logic is directly readable by humans.
+- There are some post-hoc explanations, where methods applied to complex models (deep neural networks) after training to explain specific outcomes.
+- It includes feature importance rankings, heat maps, counterfactuals, and tools like LIME or SHAP.
+
+## Benefits of Explainable AI
+
+- In healthcare, explainable AI highlights clinical indicators like vital signs or scan regions that contribute to a risk score or diagnosis.
+- In financial services, explainable AI helps identify key factors behind a loan decision, credit risk score, or fraud alert.
+- In auditing and compliance, explainable AI helps teams spot data bias, debug any errors, and ensure that regulatory or governance standards are met.
+
+## Challenges and Concerns of Explainable AI
+
+- Simple, transparent models often lack the predictive power of complex "black-box" models. Meanwhile, post-hoc explanation tools only offer rough approximations that can misrepresent how the model works.
+- Detailed explanations can expose proprietary algorithms to theft and leak sensitive training data. Bad actors can also use these insights to "game" automated systems, such as bypassing fraud filters.
+- Charts and feature weights can create a false sense of trust, causing users to over-rely on flawed outputs. Too much complex data can also overwhelm decision-makers in fast-paced settings.
+- There is no universal definition or standard metric to measure if an explanation is accurate or useful. This makes it hard to meet varying legal standards across industries.
+- Generating real-time explanations requires extra processing power that slows down system performance. Developers must also constantly update and re-verify explanation tools whenever the AI model is retrained.
+
+## Conclusion
+
+- There's no denying the fact that Explainable AI is changing how we understand Artificial Intelligence and helps us with key components of our work. The potential benefits outweigh the potential risks.
+- Right now, humans have to know how to make and maintain a critical eye while observing and understanding the progress explainable AI makes to assist, not replace. After all, it depends on us to make AI (especially explainable AI) a great tool that despite its many flaws, can help us out in countless ways.
+
+## Reference Sources:
+
+- [NIST Four Principles of Explainable AI](https://nvlpubs.nist.gov/nistpubs/ir/2021/nist.ir.8312.pdf)
+- [Red Hat](https://www.redhat.com/en/topics/ai/what-explainable-ai)
+- [Science Direct](https://www.sciencedirect.com/science/article/pii/S1566253523001148)
+- [IBM](https://www.ibm.com/think/topics/explainable-ai)
